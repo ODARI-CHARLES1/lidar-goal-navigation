@@ -1,0 +1,6 @@
+# LIDAR Goal Navigation - Requirements
+# Install with: pip install -r requirements.txt
+
+numpy>=1.21.0
+opencv-python>=4.5.0
+pygame>=2.0.0
